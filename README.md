@@ -33,8 +33,8 @@ Le corpus donne 146 chunks, donc 146 vecteurs indexés.
 ## Installation
 
 ```bash
-git clone https://github.com/<ton-utilisateur>/rag-maintenance-industrielle.git
-cd rag-maintenance-industrielle
+git clone https://github.com/AhmedBoudriga/rag-MiniProjet.git
+cd rag-MiniProjet
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
